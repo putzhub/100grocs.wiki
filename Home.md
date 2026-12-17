@@ -1,0 +1,13 @@
+Welcome to the 100grocs wiki! This project originally forked the 100devs todo list project. That project is quite old, so modernizing it requires some updates.
+
+Use this space to just keep track of anything you find that you want to share with others or have as a reference for later.
+
+## Mongoose
+The original version of this project used mongoose 5. As of writing, Mongoose is now on version 9.
+
+Here are the changelogs for each major version change and what was changed:
+* https://mongoosejs.com/docs/migrating_to_5.html
+* https://mongoosejs.com/docs/migrating_to_6.html
+* https://mongoosejs.com/docs/migrating_to_7.html
+* https://mongoosejs.com/docs/migrating_to_8.html
+* https://mongoosejs.com/docs/migrating_to_9.html
